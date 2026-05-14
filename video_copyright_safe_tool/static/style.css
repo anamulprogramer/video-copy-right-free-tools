@@ -1,0 +1,21 @@
+body {
+  background: linear-gradient(135deg, #eef3ff, #f9fbff);
+  min-height: 100vh;
+}
+.hero {
+  background: #111827;
+  color: white;
+  border-radius: 24px;
+  padding: 35px;
+  text-align: center;
+}
+.hero h1 {
+  font-weight: 800;
+}
+.card {
+  border-radius: 22px;
+}
+.btn {
+  border-radius: 14px;
+  font-weight: 700;
+}
